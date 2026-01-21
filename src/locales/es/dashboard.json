@@ -1,0 +1,12 @@
+{
+  "title": "Panel de Control",
+  "overview": "Resumen",
+  "stats": {
+    "users": "Usuarios Totales",
+    "revenue": "Ingresos",
+    "orders": "Pedidos"
+  },
+  "recentActivity": "Actividad Reciente",
+  "viewAll": "Ver Todo"
+}
+

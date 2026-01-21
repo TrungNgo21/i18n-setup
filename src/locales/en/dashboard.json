@@ -1,0 +1,12 @@
+{
+  "title": "Dashboard",
+  "overview": "Overview",
+  "stats": {
+    "users": "Total Users",
+    "revenue": "Revenue",
+    "orders": "Orders"
+  },
+  "recentActivity": "Recent Activity",
+  "viewAll": "View All"
+}
+

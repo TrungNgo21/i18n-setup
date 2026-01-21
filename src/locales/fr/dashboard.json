@@ -1,0 +1,12 @@
+{
+  "title": "Tableau de Bord",
+  "overview": "Aperçu",
+  "stats": {
+    "users": "Utilisateurs Totaux",
+    "revenue": "Revenu",
+    "orders": "Commandes"
+  },
+  "recentActivity": "Activité Récente",
+  "viewAll": "Voir Tout"
+}
+
